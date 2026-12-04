@@ -2,7 +2,7 @@
 
 **Prioritize urgent requests. Allocate compatible stock. Reduce expiry waste.**
 
-A full-stack Data Structures & Algorithms (DSA) capstone project that simulates intelligent blood allocation & emergency dispatch for hospitals. The system processes hospital blood requests based on urgency, blood-group compatibility, available inventory, & expiry dates using manually implemented data structures & algorithms.
+A full-stack Data Structures & Algorithms (DSA) capstone project that simulates intelligent blood allocation & emergency dispatch for hospitals. The system processes hospital blood requests based on the urgency, blood-group compatibility, available inventory, & expiry dates using manually implemented data structures & algorithms.
 
 > ⚠️ **Educational Simulation Only:** This project uses synthetic data & a simplified blood-group compatibility table for educational purposes. It is not clinical decision-support software and must never be used for real blood transfusion decisions.
 
