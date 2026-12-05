@@ -17,7 +17,7 @@ This project demonstrates how fundamental DSA concepts can be applied to a real-
 The engine determines:
 
 - Which hospital request should be processed next.
-- Whether compatible blood stock is available.
+- Whether compatible blood stock is available or not.
 - Which blood units should be allocated first.
 - How to minimize unnecessary expiry-related wastage.
 - How inventory should be updated after dispatch.
