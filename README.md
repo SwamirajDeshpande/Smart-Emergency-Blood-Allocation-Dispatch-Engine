@@ -96,8 +96,6 @@ The core assessed logic is implemented manually in `backend/app/dsa/`.
 
 ## 🛠️ Tech Stack
 
-## 🛠️ Tech Stack
-
 | Layer | Technology | Why |
 |---|---|---|
 | Frontend | **React 18 + Vite** | Fast development server and simple component model |
