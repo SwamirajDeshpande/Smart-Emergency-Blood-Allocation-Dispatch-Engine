@@ -72,8 +72,6 @@ Unlike conventional implementations, the assessed DSA logic is written manually 
 
 </div>
 
-<div align="center">
-
 <img src="C:\Users\Dell\Downloads\System Achitecture.png" alt="System Architecture" width="800" style="border-radius: 8px; border: 1px solid #ddd; margin: 20px 0;"/>
 
 ---
